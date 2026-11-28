@@ -1,6 +1,6 @@
 <!-- Animated Wave Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:06b6d4&height=200&section=header&text=Hi,%20I'm%20Raghav%20Bansal%20👋&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Code%20•%20Learn%20•%20Build&descAlignY=58&descSize=18" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:06b6d4&height=200&section=header&text=Hi,%20I'm%20Raghav%20Bansal%20&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Code%20•%20Learn%20•%20Build&descAlignY=58&descSize=18" width="100%"/>
 </p>
 
 <!-- Animated Typing Text -->
@@ -13,8 +13,7 @@
 ---
 
 ### 🚀 About Me
-- 🔭 Currently practicing **C++ & Data Structures / Algorithms**
-- 🌱 Learning **AI & Machine Learning**, **Java**, and **Python**
+- 🌱 Learning **C**,**C++**, **Java**, and **Python**
 - 💡 Love solving problems and building clean projects
 
 ---
