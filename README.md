@@ -25,7 +25,6 @@
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </p>
 
 ---
@@ -40,23 +39,3 @@
 </p>
 
 ---
-
-### 📊 GitHub Stats & Streak
-<p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=RaghavBansal007&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="170em" src="https://streak-stats.demolab.com?user=RaghavBansal007&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaghavBansal007&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<!-- Animated Activity Graph -->
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RaghavBansal007&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
-<!-- Animated Wave Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:4f46e5&height=100&section=footer" width="100%"/>
-</p>
